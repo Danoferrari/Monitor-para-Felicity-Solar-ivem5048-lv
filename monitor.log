@@ -1,0 +1,4 @@
+2026-11-27 20:15:32,389 INFO No habia ningun SOC guardado: se estimara por voltaje en la primera lectura
+2026-11-27 20:15:32,417 INFO Panel web en http://192.168.1.6:5000
+2026-11-27 20:15:38,136 INFO WiFi directo: no se encontró la batería ni el inversor por WiFi [192.168.1.6 (Ethernet adapter Puente de red): timed out]
+2026-11-27 20:16:17,533 INFO Copia guardada en D:\danoo\1Solar\Felicity Monitor\copias_seguridad\respaldo_2026-11-27.zip
